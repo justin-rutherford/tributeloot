@@ -6,6 +6,9 @@ local L = LibStub("AceLocale-3.0"):GetLocale("TributeLoot")
 TributeLoot.title = "TL"
 TributeLoot.version = "TributeLoot @project-version@"
 
+-- WoW API compatibility
+local GetItemInfo = C_Item and C_Item.GetItemInfo or GetItemInfo
+
 -------------------------------------------------------
 -- Global variable declarations
 -------------------------------------------------------
