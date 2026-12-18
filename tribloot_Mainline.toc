@@ -1,4 +1,4 @@
-## Interface: 120000, 120001
+## Interface: 120107
 ## Author: Euth - Sargeras
 ## Version: @project-version@
 ## IconTexture: 133861

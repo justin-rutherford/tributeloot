@@ -1,4 +1,4 @@
-## Interface: 40402
+## Interface: 16001
 ## Author: Euth - Sargeras
 ## Version: @project-version@
 ## Title: TributeLoot
